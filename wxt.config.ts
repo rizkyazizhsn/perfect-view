@@ -6,6 +6,7 @@ export default defineConfig({
   manifest: {
     name: 'Perfect View',
     action: { default_title: 'Buka Perfect View' },
-    permissions: ['activeTab'],
+    permissions: ['activeTab', 'scripting', 'webNavigation'],
+    optional_host_permissions: ['http://*/*', 'https://*/*'],
   },
 })

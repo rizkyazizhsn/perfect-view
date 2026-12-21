@@ -3,31 +3,123 @@
 <meta charset="utf-8">
 <title>Uji breakpoint</title>
 <style>
-body { margin: 0; font: 500 24px system-ui; color: #142950; background: #fff }
-main { padding: 6vw; display: grid; gap: 4vw }
-h1 { font-size: clamp(48px, 8vw, 140px); letter-spacing: -.06em; margin: 0 }
-h1::after { content: 'Di bawah 768 px' }
-div { display: grid; grid-template-columns: repeat(var(--columns, 1), 1fr); gap: 2vw }
-span { display: grid; place-items: center; height: clamp(120px, 14vw, 260px); font-size: clamp(36px, 6vw, 88px); background: #bcceff }
-span:nth-child(2) { background: #8ee1d1 }
-span:nth-child(3) { background: #ffce87 }
-span:nth-child(4) { background: #f9aecc }
-@media (min-width: 768px) {
-  h1::after { content: '768–1199 px' }
-  div { --columns: 2 }
-}
-@media (min-width: 1200px) {
-  h1::after { content: '1200–1599 px' }
-  div { --columns: 3 }
-}
-@media (min-width: 1600px) {
-  h1::after { content: '1600 px ke atas' }
-  div { --columns: 4 }
-}
+  body {
+    margin: 0;
+    font: 500 24px system-ui;
+    color: #142950;
+    background: #fff
+  }
+
+  main {
+    padding: 6vw;
+    display: grid;
+    gap: 4vw
+  }
+
+  h1 {
+    font-size: clamp(48px, 8vw, 140px);
+    letter-spacing: -.06em;
+    margin: 0
+  }
+
+  h1::after {
+    content: 'Di bawah 768 px'
+  }
+
+  div {
+    display: grid;
+    grid-template-columns: repeat(var(--columns, 1), 1fr);
+    gap: 2vw
+  }
+
+  span {
+    display: grid;
+    place-items: center;
+    height: clamp(120px, 14vw, 260px);
+    font-size: clamp(36px, 6vw, 88px);
+    background: #bcceff
+  }
+
+  span:nth-child(2) {
+    background: #8ee1d1
+  }
+
+  span:nth-child(3) {
+    background: #ffce87
+  }
+
+  span:nth-child(4) {
+    background: #f9aecc
+  }
+
+  @media (min-width: 768px) {
+    h1::after {
+      content: '768–1199 px'
+    }
+
+    div {
+      --columns: 2
+    }
+  }
+
+  @media (min-width: 1200px) {
+    h1::after {
+      content: '1200–1599 px'
+    }
+
+    div {
+      --columns: 3
+    }
+  }
+
+  @media (min-width: 1600px) {
+    h1::after {
+      content: '1600 px ke atas'
+    }
+
+    div {
+      --columns: 4
+    }
+  }
+
+  form {
+    display: grid;
+    gap: 1rem;
+    max-width: 32rem
+  }
+
+  input,
+  textarea {
+    padding: 10px;
+    font: inherit;
+    min-width: 0
+  }
+
+  summary {
+    cursor: pointer
+  }
+
+  section {
+    min-height: 115vh;
+    display: grid;
+    align-content: space-between;
+    background: #edf1f6;
+    padding: 3vw
+  }
 </style>
 <main>
   Uji breakpoint
   <h1></h1>
   <div><span>1</span><span>2</span><span>3</span><span>4</span></div>
+  <details>
+    <summary id="expand">Uji klik</summary>Panel terbuka
+  </details>
+  <form><input id="query" aria-label="Pencarian" placeholder="Ketik untuk menguji sinkronisasi"><textarea id="note"
+      placeholder="Catatan"></textarea></form>
+  <section>Gulir ke bawah<p>Tengah</p>
+    <p>Akhir halaman</p>
+  </section>
+  <script src="/mirror.js"></script>
 </main>
+
 </html>
