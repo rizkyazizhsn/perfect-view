@@ -1,6 +1,6 @@
 # Perfect View
 
-Ekstensi Chrome Manifest V3 dengan WXT, Vue 3 dan TypeScript. Saat ini klik ikon ekstensi membuka workspace dan menampilkan URL tab HTTP(S) aktif. Preview perangkat masih dalam [rencana pengembangan](PLAN.md).
+Ekstensi Chrome Manifest V3 dengan WXT, Vue 3 dan TypeScript. Klik ikon ekstensi untuk membandingkan empat ukuran viewport CSS. Lihat [rencana pengembangan](PLAN.md).
 
 ## Pengembangan
 
@@ -14,7 +14,7 @@ pnpm dev
 
 Skrip postinstall menjalankan `wxt prepare` untuk menghasilkan konfigurasi TypeScript di `.wxt/`. Jika skrip instalasi dinonaktifkan, jalankan `pnpm exec wxt prepare` sebelum typecheck.
 
-Di Chrome pengembangan, buka situs HTTP(S), klik ikon Perfect View dan cocokkan URL yang muncul di tab baru. Untuk halaman internal Chrome, workspace akan menampilkan petunjuk.
+Buka situs HTTP(S) di Chrome pengembangan dan klik ikon Perfect View. Gunakan Demo untuk memeriksa susunan 1, 2, 3 dan 4 kolom. Putar ponsel untuk menguji perubahan menjadi dua kolom. Zoom hanya mengubah skala visual. Situs yang menolak iframe perlu dibuka terpisah. Prototipe belum menyinkronkan interaksi atau mengemulasikan user agent.
 
 ## Build
 
